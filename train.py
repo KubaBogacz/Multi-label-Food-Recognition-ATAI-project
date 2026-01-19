@@ -118,6 +118,22 @@ class MetricsTracker:
         }
 
 
+def mixup_data(x, y_class, y_ing, alpha=1.0, device='cuda'):
+    """Returns mixed inputs, pairs of targets, and lambda"""
+    if alpha > 0:
+        lam = np.random.beta(alpha, alpha)
+    else:
+        lam = 1
+
+    batch_size = x.size(0)
+    index = torch.randperm(batch_size).to(device)
+
+    mixed_x = lam * x + (1 - lam) * x[index, :]
+    y_class_a, y_class_b = y_class, y_class[index]
+    y_ing_a, y_ing_b = y_ing, y_ing[index, :]
+    return mixed_x, y_class_a, y_class_b, y_ing_a, y_ing_b, lam
+
+
 def train_epoch(model, dataloader, criterion, optimizer, device):
     """Train for one epoch"""
     model.train()
@@ -129,11 +145,40 @@ def train_epoch(model, dataloader, criterion, optimizer, device):
         class_labels = batch['class_id'].to(device)
         ingredient_labels = batch['ingredient_labels'].to(device)
         
-        # Forward pass
-        class_output, ingredient_output = model(images)
-        total_loss, class_loss, ingredient_loss = criterion(
-            class_output, ingredient_output, class_labels, ingredient_labels
-        )
+        # Apply Mixup (50% chance or always, let's do always for simplicity if alpha > 0)
+        # Note: Mixup modifies the loss calculation
+        if config.MIXUP_ALPHA > 0:
+            images, class_a, class_b, ing_a, ing_b, lam = mixup_data(
+                images, class_labels, ingredient_labels, config.MIXUP_ALPHA, device
+            )
+            
+            # Forward pass
+            class_output, ingredient_output = model(images)
+            
+            # Loss calculation for mixed targets
+            # We need to manually calculate weighted loss for both targets
+            # Since CombinedLoss encapsulates logic, we call it twice and mix
+            loss_a, class_loss_a, ing_loss_a = criterion(class_output, ingredient_output, class_a, ing_a)
+            loss_b, class_loss_b, ing_loss_b = criterion(class_output, ingredient_output, class_b, ing_b)
+            
+            total_loss = lam * loss_a + (1 - lam) * loss_b
+            class_loss = lam * class_loss_a + (1 - lam) * class_loss_b
+            ingredient_loss = lam * ing_loss_a + (1 - lam) * ing_loss_b
+            
+            # For metrics, we just use the first set of labels (approximate) 
+            # or skip metric update for mixed batch. 
+            # Better to not track accuracy during training with mixup as it's confusing.
+            # We will use class_a for rough estimation
+            target_class = class_a
+            target_ing = ing_a 
+        else:
+            # Standard training
+            class_output, ingredient_output = model(images)
+            total_loss, class_loss, ingredient_loss = criterion(
+                class_output, ingredient_output, class_labels, ingredient_labels
+            )
+            target_class = class_labels
+            target_ing = ingredient_labels
         
         # Backward pass
         optimizer.zero_grad()
@@ -141,7 +186,7 @@ def train_epoch(model, dataloader, criterion, optimizer, device):
         optimizer.step()
         
         # Update metrics
-        metrics.update(class_output, ingredient_output, class_labels, ingredient_labels,
+        metrics.update(class_output, ingredient_output, target_class, target_ing,
                       total_loss, class_loss, ingredient_loss)
         
         # Update progress bar
@@ -177,7 +222,7 @@ def validate(model, dataloader, criterion, device):
     return metrics.get_metrics()
 
 
-def train(backbone='resnet50', num_epochs=None, resume_from=None, freeze_backbone=False, use_pos_weight=True, learning_rate=None):
+def train(backbone='efficientnet_b0', num_epochs=None, resume_from=None, freeze_backbone=False, use_pos_weight=True, learning_rate=None):
     """Main training function"""
     
     # Setup logging
@@ -364,7 +409,7 @@ if __name__ == '__main__':
     import argparse
     
     parser = argparse.ArgumentParser(description='Train food classification model')
-    parser.add_argument('--backbone', type=str, default='resnet50',
+    parser.add_argument('--backbone', type=str, default='efficientnet_b0',
                        choices=['resnet50', 'resnet101', 'efficientnet_b0'],
                        help='Backbone architecture')
     parser.add_argument('--epochs', type=int, default=None,

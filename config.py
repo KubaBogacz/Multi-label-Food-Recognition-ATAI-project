@@ -57,6 +57,7 @@ RANDOM_BRIGHTNESS = 0.2
 RANDOM_CONTRAST = 0.2
 RANDOM_HUE = 0.1
 RANDOM_RESIZED_CROP_SCALE = (0.8, 1.0) # Scale range for RandomResizedCrop
+MIXUP_ALPHA = 0.2  # Alpha for Mixup (Beta distribution)
 
 # Model parameters
 DROPOUT_RATE = 0.5  # Increased from default for better generalization
