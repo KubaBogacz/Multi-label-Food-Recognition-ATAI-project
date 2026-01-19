@@ -1,0 +1,55 @@
+================================================================================
+================================================================================
+Started at: 2026-01-10 21:57:33
+Using device: cuda
+Loading datasets...
+Loaded 118210 images for train split
+Loaded 19826 images for val split
+Creating model with backbone: resnet50
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+warnings.warn(
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+warnings.warn(msg)
+Computing pos_weight for ingredient class imbalance...
+✓ pos_weight computed: min=6.69, max=100.00, mean=88.94
+Starting training for 3 epochs...
+============================================================
+Epoch 1/3
+============================================================
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+Train - Loss: 5.9921, Class Acc: 2.08%, Ingredient F1: 0.0590
+Val   - Loss: 5.6833, Class Acc: 3.76%, Ingredient F1: 0.0760
+Saved best model with val loss: 5.6833
+============================================================
+Epoch 2/3
+============================================================
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+Train - Loss: 5.6921, Class Acc: 3.56%, Ingredient F1: 0.0707
+Val   - Loss: 5.4511, Class Acc: 5.21%, Ingredient F1: 0.0842
+Saved best model with val loss: 5.4511
+============================================================
+Epoch 3/3
+============================================================
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+warnings.warn(str(msg))
+Train - Loss: 5.4836, Class Acc: 5.03%, Ingredient F1: 0.0818
+Val   - Loss: 5.1722, Class Acc: 7.28%, Ingredient F1: 0.1045
+Saved best model with val loss: 5.1722
+================================================================================
+================================================================================

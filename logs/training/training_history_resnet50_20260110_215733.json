@@ -1,0 +1,66 @@
+{
+    "backbone": "resnet50",
+    "num_epochs": 3,
+    "best_val_loss": 5.172240662190222,
+    "timestamp": "20260110_215733",
+    "history": {
+        "train": [
+            {
+                "loss": 5.99207261773343,
+                "class_loss": 5.01519477893277,
+                "ingredient_loss": 0.9768778413655148,
+                "class_accuracy": 2.0785043566534136,
+                "ingredient_precision": 0.0378648807904995,
+                "ingredient_recall": 0.13335240046293217,
+                "ingredient_f1": 0.05898204561701828
+            },
+            {
+                "loss": 5.692085377353776,
+                "class_loss": 4.780129542370126,
+                "ingredient_loss": 0.911955832676894,
+                "class_accuracy": 3.5639962778106757,
+                "ingredient_precision": 0.041800542656632377,
+                "ingredient_recall": 0.22847298897210436,
+                "ingredient_f1": 0.07067132962568885
+            },
+            {
+                "loss": 5.483554540758043,
+                "class_loss": 4.611549370021072,
+                "ingredient_loss": 0.8720051718984148,
+                "class_accuracy": 5.0334151087048475,
+                "ingredient_precision": 0.047696552191308986,
+                "ingredient_recall": 0.28724187319028555,
+                "ingredient_f1": 0.08180875025336927
+            }
+        ],
+        "val": [
+            {
+                "loss": 5.683330742389925,
+                "class_loss": 4.7781273764948695,
+                "ingredient_loss": 0.9052033749799575,
+                "class_accuracy": 3.757691919701402,
+                "ingredient_precision": 0.046226978695914404,
+                "ingredient_recall": 0.2137880891004032,
+                "ingredient_f1": 0.07601695950964078
+            },
+            {
+                "loss": 5.451142910603554,
+                "class_loss": 4.588341293411871,
+                "ingredient_loss": 0.8628016132020181,
+                "class_accuracy": 5.205285988096439,
+                "ingredient_precision": 0.049731624230771994,
+                "ingredient_recall": 0.2742415229030339,
+                "ingredient_f1": 0.08419510373713432
+            },
+            {
+                "loss": 5.172240662190222,
+                "class_loss": 4.363380408671595,
+                "ingredient_loss": 0.8088602557057335,
+                "class_accuracy": 7.278321396146474,
+                "ingredient_precision": 0.061516031557536065,
+                "ingredient_recall": 0.3458258972833631,
+                "ingredient_f1": 0.10445198642443602
+            }
+        ]
+    }
+}

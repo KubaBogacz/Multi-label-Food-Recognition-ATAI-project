@@ -1,0 +1,381 @@
+
+================================================================================
+================================================================================
+
+Started at: 2026-01-14 15:29:25
+Using device: cuda
+
+Loading datasets...
+Loaded 118210 images for train split
+Loaded 19826 images for val split
+
+Creating model with backbone: resnet50
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+
+Computing pos_weight for ingredient class imbalance...
+✓ pos_weight computed: min=2.59, max=20.00, mean=12.27
+
+Starting training for 17 epochs...
+
+============================================================
+Epoch 1/17
+============================================================
+
+Train - Loss: 3.2204, Class Acc: 27.20%, Ingredient F1: 0.2925
+Val   - Loss: 2.3653, Class Acc: 41.32%, Ingredient F1: 0.4164
+Saved best model with val loss: 2.3653
+
+============================================================
+Epoch 2/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 2.3380, Class Acc: 42.09%, Ingredient F1: 0.4025
+Val   - Loss: 2.1178, Class Acc: 47.06%, Ingredient F1: 0.4600
+Saved best model with val loss: 2.1178
+
+============================================================
+Epoch 3/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 2.0672, Class Acc: 47.69%, Ingredient F1: 0.4467
+Val   - Loss: 1.9569, Class Acc: 51.41%, Ingredient F1: 0.4923
+Saved best model with val loss: 1.9569
+
+============================================================
+Epoch 4/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.8906, Class Acc: 51.45%, Ingredient F1: 0.4749
+Val   - Loss: 1.8893, Class Acc: 52.49%, Ingredient F1: 0.5160
+Saved best model with val loss: 1.8893
+
+============================================================
+Epoch 5/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.7590, Class Acc: 54.17%, Ingredient F1: 0.4980
+Val   - Loss: 1.8449, Class Acc: 53.58%, Ingredient F1: 0.5234
+Saved best model with val loss: 1.8449
+
+============================================================
+Epoch 6/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.6492, Class Acc: 56.60%, Ingredient F1: 0.5163
+Val   - Loss: 1.8017, Class Acc: 54.95%, Ingredient F1: 0.5380
+Saved best model with val loss: 1.8017
+
+============================================================
+Epoch 7/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.5550, Class Acc: 58.56%, Ingredient F1: 0.5341
+Val   - Loss: 1.7943, Class Acc: 55.47%, Ingredient F1: 0.5476
+Saved best model with val loss: 1.7943
+
+============================================================
+Epoch 8/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.4734, Class Acc: 60.28%, Ingredient F1: 0.5466
+Val   - Loss: 1.8106, Class Acc: 55.19%, Ingredient F1: 0.5489
+
+============================================================
+Epoch 9/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.3973, Class Acc: 61.88%, Ingredient F1: 0.5600
+Val   - Loss: 1.7821, Class Acc: 56.13%, Ingredient F1: 0.5629
+Saved best model with val loss: 1.7821
+
+============================================================
+Epoch 10/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.3332, Class Acc: 63.18%, Ingredient F1: 0.5720
+Val   - Loss: 1.8255, Class Acc: 55.90%, Ingredient F1: 0.5615
+
+============================================================
+Epoch 11/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.2615, Class Acc: 64.91%, Ingredient F1: 0.5859
+Val   - Loss: 1.7838, Class Acc: 56.70%, Ingredient F1: 0.5736
+
+============================================================
+Epoch 12/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.2087, Class Acc: 66.06%, Ingredient F1: 0.5951
+Val   - Loss: 1.8148, Class Acc: 57.26%, Ingredient F1: 0.5728
+
+============================================================
+Epoch 13/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.1538, Class Acc: 67.39%, Ingredient F1: 0.6059
+Val   - Loss: 1.8309, Class Acc: 56.84%, Ingredient F1: 0.5749
+
+============================================================
+Epoch 14/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.0966, Class Acc: 68.76%, Ingredient F1: 0.6164
+Val   - Loss: 1.8613, Class Acc: 56.67%, Ingredient F1: 0.5741
+
+============================================================
+Epoch 15/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 1.0468, Class Acc: 69.77%, Ingredient F1: 0.6267
+Val   - Loss: 1.8880, Class Acc: 56.89%, Ingredient F1: 0.5743
+
+============================================================
+Epoch 16/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 0.8179, Class Acc: 75.61%, Ingredient F1: 0.6744
+Val   - Loss: 1.8784, Class Acc: 58.84%, Ingredient F1: 0.6008
+
+============================================================
+Epoch 17/17
+============================================================
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+  warnings.warn(str(msg))
+
+
+
+Train - Loss: 0.7315, Class Acc: 77.71%, Ingredient F1: 0.6938
+Val   - Loss: 1.9283, Class Acc: 58.19%, Ingredient F1: 0.5963
+
+
+================================================================================
+================================================================================
+

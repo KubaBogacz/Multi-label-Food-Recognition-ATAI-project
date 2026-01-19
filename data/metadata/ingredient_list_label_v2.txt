@@ -1,0 +1,319 @@
+0	dijon mustard
+1	mackerel
+2	mascarpone
+3	milk
+4	minced onion
+5	cayenne pepper
+6	garlic clove
+7	chinese noodles
+8	duck meat
+9	button mushroom
+10	savoury filling
+11	tortillas
+12	red chili powder
+13	dried red chilies
+14	cookies
+15	azuki bean
+16	vanilla flavoring
+17	sausage
+18	sauerkraut
+19	bay leaves
+20	white wine
+21	irish moss
+22	croutons
+23	chili powder
+24	water
+25	blueberries
+26	vinegar
+27	chili sauce
+28	cinnamon
+29	buckwheat
+30	guacamole
+31	gold beets
+32	lime
+33	rutabaga
+34	crab
+35	horse mackere
+36	sugar
+37	chocolate
+38	dry wine
+39	egg white
+40	garlic powder
+41	tapioca
+42	lemon paste
+43	spinach
+44	grated cheese
+45	honey
+46	carrot
+47	pie shell
+48	icing
+49	lamb
+50	takoyaki
+51	nuts
+52	meat sauce
+53	yellow cake
+54	parsnips
+55	cardamom
+56	fried shallots
+57	gelatin
+58	black pepper
+59	salsa
+60	cabbage
+61	pureed fruit
+62	tomato
+63	octopus
+64	coconut flakes
+65	egg
+66	baby shrimp
+67	turmeric
+68	parsley leaves
+69	fish heads
+70	dough
+71	cocoa powder spices
+72	avocado
+73	peanuts
+74	coffee
+75	pecans
+76	flour
+77	oranges
+78	ketchup
+79	bread
+80	coriander
+81	meat
+82	potatoes
+83	bamboo shoots
+84	mung bean
+85	unsalted butter
+86	rosemary
+87	clams
+88	fish
+89	prawn
+90	ice cream
+91	chicken stock
+92	mashed potatoes
+93	cloves
+94	fish paste
+95	corn starch
+96	durum wheat
+97	cucumber
+98	cheese
+99	salad cream
+100	skim ricotta cheese
+101	pork
+102	lettuce
+103	scallion
+104	panko bread crumbs
+105	spinach
+106	chopped nuts
+107	ground beef
+108	broccoli
+109	bacon
+110	red pepper flakes
+111	oats
+112	ganache
+113	french fries
+114	cockle
+115	coconut
+116	star anise
+117	ginger
+118	tempura scraps
+119	juice
+120	lemon juice
+121	cheese curds
+122	cellophane noodles
+123	roux
+124	long thin cut of pork
+125	waffles
+126	filet mignon steaks
+127	rice wine
+128	sherry
+129	gravy
+130	bok choy
+131	rucula leaves
+132	salmon
+133	unpeeled heads of garlic
+134	hot dog
+135	seafood
+136	corn flour
+137	asiago cheese
+138	ginseng
+139	green tea
+140	kidney beans
+141	chicken
+142	kale
+143	kailan
+144	garlic chili sauce
+145	celery
+146	jam
+147	rice
+148	steak sauce
+149	pumpkin
+150	starch
+151	apple sauce
+152	fine shredded raw cabbage
+153	batter
+154	hot dog bun
+155	fresh thyme
+156	cumin
+157	nutmeg
+158	bread crumbs
+159	beef tripe
+160	cheerios
+161	noodles
+162	mangoes
+163	mutton
+164	strawberry
+165	worcestershire sauce
+166	chili pepper
+167	almond powder
+168	feta cheese
+169	cumin powder
+170	barbecue sauce
+171	dates
+172	fennel seeds
+173	garbanzo beans
+174	rice noodles
+175	eggplant
+176	medium artichokes
+177	peanut butter
+178	ground almond
+179	dijon-style prepared mustard
+180	mint leaves
+181	scallop
+182	candied fruit
+183	oregano
+184	chopped apple
+185	olives
+186	glutinous rice
+187	beef
+188	beer
+189	basil
+190	sumac
+191	mushroom
+192	cream cheese
+193	squash
+194	tarragon leaves
+195	lima beans
+196	chili
+197	gram flour
+198	egg yolks
+199	savoiardi
+200	light chicken
+201	edible mushroom
+202	vanilla
+203	cooked apples
+204	sweet sauce
+205	flavorings
+206	agar
+207	sea urchin
+208	cabbage leaf
+209	broth
+210	squid
+211	wheat starch
+212	ground white pepper
+213	seafood cocktail sauce
+214	anago
+215	oil
+216	cooked pork fat
+217	dried pea
+218	sliced beef
+219	fruit
+220	garlic
+221	tuna
+222	pork sausage
+223	ground cumin
+224	butter
+225	rack of lamb
+226	chickpea flour
+227	beef broth
+228	veal
+229	vinaigrette
+230	icing sugar
+231	lobsters
+232	bananas
+233	lettuce leaves
+234	puff pastry
+235	tapioca starch
+236	sweet corn
+237	margarine
+238	cilantro
+239	ham
+240	cherry
+241	tomato sauce
+242	buttercream
+243	potatoes starch
+244	small boiling potatoes
+245	chunjang
+246	refried beans
+247	romaine lettuce
+248	coriander seeds
+249	michigan sauce
+250	maple syrup
+251	onion
+252	white cabbage
+253	hominy
+254	pastry shell
+255	crusty bread
+256	mirin
+257	black peppercorns
+258	coconut milk
+259	almonds
+260	pickles
+261	chinese black vinegar
+262	lard
+263	jujube
+264	pea
+265	red chili pepper
+266	pepper
+267	wheat
+268	italian seasoning
+269	corn
+270	chinese sausage
+271	ear of pig
+272	pasta
+273	chicken marylands
+274	cracked black pepper
+275	biscuit
+276	shrimp
+277	rice flour
+278	beans
+279	curry
+280	besan
+281	tofu
+282	cocoa
+283	brown sugar
+284	soy
+285	leeks
+286	custard
+287	roasted peanuts
+288	vegetables
+289	brown onion
+290	flavorings and toppings
+291	dry mustard
+292	raisins
+293	rice vermicelli
+294	curry ketchup
+295	paprika
+296	anchovies
+297	condiment
+298	grilled pepper
+299	black pepper seasoning
+300	clotted cream
+301	cream
+302	lemon
+303	venison
+304	dried coconut
+305	mayonnaise
+306	whipped cream
+307	mustard
+308	whole chicken
+309	dashi
+310	herbs
+311	salted vegetables
+312	capers
+313	scallions
+314	cuttlefish
+315	sardine
+316	thickened cream
+317	soy sauce
+318	chinese shaoxing rice wine
