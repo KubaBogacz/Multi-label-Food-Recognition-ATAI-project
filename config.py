@@ -51,13 +51,13 @@ REDUCE_LR_PATIENCE = 5
 REDUCE_LR_FACTOR = 0.5
 WEIGHT_DECAY = 1e-4  # Regularization to prevent overfitting
 
-# Data augmentation
-RANDOM_ROTATION = 15
-RANDOM_BRIGHTNESS = 0.2
-RANDOM_CONTRAST = 0.2
-RANDOM_HUE = 0.1
-RANDOM_RESIZED_CROP_SCALE = (0.8, 1.0) # Scale range for RandomResizedCrop
-MIXUP_ALPHA = 0.2  # Alpha for Mixup (Beta distribution)
+# Data augmentation (REDUCED - was causing underfitting)
+RANDOM_ROTATION = 10  # Reduced from 15
+RANDOM_BRIGHTNESS = 0.1  # Reduced from 0.2
+RANDOM_CONTRAST = 0.1  # Reduced from 0.2
+RANDOM_HUE = 0.05  # Reduced from 0.1
+RANDOM_RESIZED_CROP_SCALE = (0.85, 1.0)  # Less aggressive crops (was 0.8, 1.0)
+MIXUP_ALPHA = 0.1  # Reduced from 0.2
 
 # Model parameters
 DROPOUT_RATE = 0.5  # Increased from default for better generalization
@@ -99,15 +99,15 @@ CRITICAL_ALLERGEN_IDS = {
     281: 'tofu',
 }
 
-# Aggressive augmentation parameters for allergen images
-# These simulate "kitchen stress tests" - bad lighting, blur, partial views
-ALLERGEN_AUG_BLUR_PROBABILITY = 0.3      # 30% chance of Gaussian blur
-ALLERGEN_AUG_BLUR_RADIUS = (0.5, 2.0)    # Blur radius range
-ALLERGEN_AUG_BRIGHTNESS_RANGE = (0.5, 1.5)  # Darker/brighter than normal
-ALLERGEN_AUG_CONTRAST_RANGE = (0.6, 1.4)    # Lower/higher contrast
-ALLERGEN_AUG_CROP_SCALE = (0.5, 0.9)     # More aggressive crops (partial views)
-ALLERGEN_AUG_ROTATION_RANGE = 30          # More rotation
-ALLERGEN_AUG_EXTRA_PROB = 0.5            # 50% chance to apply extra augmentations
+# Allergen augmentation parameters (REDUCED - was causing underfitting)
+# These simulate mild variations - less aggressive than before
+ALLERGEN_AUG_BLUR_PROBABILITY = 0.15     # Reduced from 0.3 (15% chance)
+ALLERGEN_AUG_BLUR_RADIUS = (0.3, 1.0)    # Reduced from (0.5, 2.0)
+ALLERGEN_AUG_BRIGHTNESS_RANGE = (0.8, 1.2)  # Reduced from (0.5, 1.5)
+ALLERGEN_AUG_CONTRAST_RANGE = (0.85, 1.15)  # Reduced from (0.6, 1.4)
+ALLERGEN_AUG_CROP_SCALE = (0.7, 0.95)    # Less aggressive (was 0.5, 0.9)
+ALLERGEN_AUG_ROTATION_RANGE = 15         # Reduced from 30
+ALLERGEN_AUG_EXTRA_PROB = 0.3            # Reduced from 0.5 (30% chance)
 
 # Allergen Loss Weighting (reduces False Negatives)
 # Higher boost = model tries harder to detect allergens (fewer FN, more FP)
