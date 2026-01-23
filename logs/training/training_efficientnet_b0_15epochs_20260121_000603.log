@@ -1,0 +1,331 @@
+
+================================================================================
+Training session started: 2026-01-21 00:06:03
+================================================================================
+
+Training log: /home/agruda/FoodRecognitionML/logs/training/training_efficientnet_b0_15epochs_20260121_000603.log
+Started at: 2026-01-21 00:06:03
+Using device: cuda
+
+Loading datasets...
+Loaded 118210 images for train split
+  → Allergen augmentation ENABLED for 79 allergen-containing classes
+Loaded 19826 images for val split
+
+Creating model with backbone: efficientnet_b0
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=EfficientNet_B0_Weights.IMAGENET1K_V1`. You can also use `weights=EfficientNet_B0_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+
+Computing pos_weight for ingredient class imbalance...
+  → Allergen boost (3.0x) applied to 20 critical ingredients
+✓ Allergen-weighted pos_weight computed (boost=3.0x)
+✓ pos_weight: min=2.59, max=42.32, mean=13.39
+
+Starting training for 15 epochs...
+
+============================================================
+Epoch 1/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+
+Train - Loss: 3.8052, Class Acc: 12.48%, Ingredient F1: 0.1657
+Val   - Loss: 2.2866, Class Acc: 44.43%, Ingredient F1: 0.4142
+Saved best model with val loss: 2.2866
+
+============================================================
+Epoch 2/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+
+Train - Loss: 2.9841, Class Acc: 20.55%, Ingredient F1: 0.2210
+Val   - Loss: 1.9615, Class Acc: 51.36%, Ingredient F1: 0.4718
+Saved best model with val loss: 1.9615
+
+============================================================
+Epoch 3/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+
+Train - Loss: 2.7181, Class Acc: 24.22%, Ingredient F1: 0.2478
+Val   - Loss: 1.8073, Class Acc: 54.41%, Ingredient F1: 0.4970
+Saved best model with val loss: 1.8073
+
+============================================================
+Epoch 4/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.5809, Class Acc: 25.96%, Ingredient F1: 0.2625
+Val   - Loss: 1.8093, Class Acc: 55.47%, Ingredient F1: 0.5084
+
+============================================================
+Epoch 5/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+
+Train - Loss: 2.4633, Class Acc: 26.44%, Ingredient F1: 0.2631
+Val   - Loss: 1.6899, Class Acc: 57.42%, Ingredient F1: 0.5188
+Saved best model with val loss: 1.6899
+
+============================================================
+Epoch 6/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.3711, Class Acc: 28.17%, Ingredient F1: 0.2774
+Val   - Loss: 1.6534, Class Acc: 58.07%, Ingredient F1: 0.5386
+Saved best model with val loss: 1.6534
+
+============================================================
+Epoch 7/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+
+Train - Loss: 2.3280, Class Acc: 29.80%, Ingredient F1: 0.2885
+Val   - Loss: 1.6530, Class Acc: 58.30%, Ingredient F1: 0.5437
+Saved best model with val loss: 1.6530
+
+============================================================
+Epoch 8/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.2444, Class Acc: 28.88%, Ingredient F1: 0.2801
+Val   - Loss: 1.6301, Class Acc: 58.76%, Ingredient F1: 0.5491
+Saved best model with val loss: 1.6301
+
+============================================================
+Epoch 9/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.2178, Class Acc: 29.18%, Ingredient F1: 0.2836
+Val   - Loss: 1.6365, Class Acc: 58.54%, Ingredient F1: 0.5533
+
+============================================================
+Epoch 10/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.1677, Class Acc: 30.57%, Ingredient F1: 0.2948
+Val   - Loss: 1.5844, Class Acc: 59.93%, Ingredient F1: 0.5594
+Saved best model with val loss: 1.5844
+
+============================================================
+Epoch 11/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.1463, Class Acc: 31.41%, Ingredient F1: 0.3005
+Val   - Loss: 1.5898, Class Acc: 60.02%, Ingredient F1: 0.5693
+
+============================================================
+Epoch 12/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+
+Train - Loss: 2.0906, Class Acc: 31.42%, Ingredient F1: 0.3002
+Val   - Loss: 1.5938, Class Acc: 60.13%, Ingredient F1: 0.5714
+
+============================================================
+Epoch 13/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.0977, Class Acc: 31.43%, Ingredient F1: 0.3016
+Val   - Loss: 1.5829, Class Acc: 60.27%, Ingredient F1: 0.5741
+Saved best model with val loss: 1.5829
+
+============================================================
+Epoch 14/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.0214, Class Acc: 31.96%, Ingredient F1: 0.3045
+Val   - Loss: 1.5720, Class Acc: 60.38%, Ingredient F1: 0.5777
+Saved best model with val loss: 1.5720
+
+============================================================
+Epoch 15/15
+============================================================
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 4 bytes but only got 0. 
+  warnings.warn(str(msg))
+/home/agruda/miniconda3/envs/food/lib/python3.12/site-packages/PIL/TiffImagePlugin.py:949: UserWarning: Corrupt EXIF data.  Expecting to read 12 bytes but only got 8. 
+  warnings.warn(str(msg))
+
+Train - Loss: 2.0056, Class Acc: 32.44%, Ingredient F1: 0.3078
+Val   - Loss: 1.5748, Class Acc: 60.34%, Ingredient F1: 0.5718
+
+Training completed! Best validation loss: 1.5720
+Training history saved to:
+  /home/agruda/FoodRecognitionML/logs/training/training_history_efficientnet_b0_20260121_000603.json
+  /home/agruda/FoodRecognitionML/checkpoints/run_efficientnet_b0_20260121_000603/training_history.json
+
+================================================================================
+Training session ended: 2026-01-21 12:17:07
+================================================================================
+

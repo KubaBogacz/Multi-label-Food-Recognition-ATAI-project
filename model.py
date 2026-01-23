@@ -73,8 +73,9 @@ class FoodClassificationModel(nn.Module):
         
         # Multi-label ingredient classification head (using SimpleHead)
         # Note: Returns logits, sigmoid applied in loss function for numerical stability
+        # Experiment 5: Conditional: Uses backbone features + class probabilities
         self.ingredient_head = SimpleHead(
-            in_features=num_features,
+            in_features=num_features + config.NUM_CLASSES,
             out_features=config.NUM_INGREDIENTS,
             hidden=1024,
             dropout=config.DROPOUT_RATE
@@ -90,7 +91,15 @@ class FoodClassificationModel(nn.Module):
         
         # Classification outputs (both return logits)
         class_output = self.class_head(features)
-        ingredient_output = self.ingredient_head(features)
+        
+        # Conditional Ingredient Head: Concatenate features with class probabilities
+        # Detach class_output to prevent gradients flowing back from ingredient loss to class head? 
+        # Actually, letting them flow might help Class Head learn features useful for ingredients too.
+        # But usually, providing the prediction is enough. Let's keep gradients for now as it's a shared backbone anyway.
+        class_probs = torch.softmax(class_output, dim=1)
+        combined_features = torch.cat([features, class_probs], dim=1)
+        
+        ingredient_output = self.ingredient_head(combined_features)
         
         return class_output, ingredient_output
     
