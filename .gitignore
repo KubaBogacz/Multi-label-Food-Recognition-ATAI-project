@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch (Ignore weights)
+*.pth
+*.pt
+#Idk, it is probably too fat for githubxd 
+!best_model.pth
+
+# Logs (Ignore training logs)
+logs/
+
+# Checkpoints (Ignore all training checkpoints)
+checkpoints/
+
+# Training history JSON files
+training_history*.json
+
+# Data (Images empty, Metadata kept)
+data/images/*
+!data/images/.gitkeep
+
+# Global file types often in data
+*.jpg
+*.jpeg
+# *.png is ignored generally, but unignored for experiments below
+*.png
+*.gif
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+# *.log # User wants to keep logs
+
+# Models (Empty)
+models/*
+!models/.gitkeep
+
+# Archive
+archive/
+
+# Experiments (Keep pngs)
+!experiments/**/*.png
