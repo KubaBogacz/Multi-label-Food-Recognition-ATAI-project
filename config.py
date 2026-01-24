@@ -26,9 +26,9 @@ DESIGN_SPECS_DIR = os.path.join(SPECS_DIR, 'design')
 CLASS_LIST = os.path.join(METADATA_DIR, 'class_list.txt')
 CLASS_INGREDIENT = os.path.join(METADATA_DIR, 'class_ingredient_v2.txt')
 INGREDIENT_LIST = os.path.join(METADATA_DIR, 'ingredient_list_label_v2.txt')
-TRAIN_FILE = os.path.join(METADATA_DIR, 'train_local.txt')
-VAL_FILE = os.path.join(METADATA_DIR, 'val_local.txt')
-TEST_FILE = os.path.join(METADATA_DIR, 'test_local.txt')
+TRAIN_FILE = os.path.join(METADATA_DIR, 'train_finetune_v2.txt')
+VAL_FILE = os.path.join(METADATA_DIR, 'val_finetune_v2.txt')
+TEST_FILE = os.path.join(METADATA_DIR, 'test_finetune_v2.txt')
 
 # Optional sample limits (set to None for full splits)
 TRAIN_SAMPLE_LIMIT = None
@@ -76,23 +76,32 @@ DROPOUT_RATE = 0.5  # Increased from default for better generalization
 ALLERGEN_AUGMENTATION_ENABLED = True  # Toggle on/off
 
 # Allergen ingredient IDs (from ingredient_list_label_v2.txt)
-# Limited to allergens that exist in the locally filtered metadata splits
+# These are the HIGH PRIORITY allergens with poor detection rates
 CRITICAL_ALLERGEN_IDS = {
-    # Eggs present locally
+    # Eggs (FNR: 31.6%) - CRITICAL
     65: 'egg',
+    39: 'egg white', 
     198: 'egg yolks',
-    # Nuts seen in current subset
+    # Nuts (FNR: 28.7%) - CRITICAL  
+    73: 'peanuts',
+    75: 'pecans',
+    167: 'almond powder',
+    178: 'ground almond',
+    177: 'peanut butter',
+    259: 'almonds',
+    287: 'roasted peanuts',
     51: 'nuts',
     106: 'chopped nuts',
-    # Baking staples
+    # Dairy (FNR: 16.8%) - HIGH
+    98: 'cheese',
+    3: 'milk',
+    224: 'butter',
+    301: 'cream',
+    # Other common allergens
     76: 'flour',
     79: 'bread',
-    # Dairy present locally
-    98: 'cheese',
-    224: 'butter',
-    # Soy-based proteins/sauces
-    281: 'tofu',
     317: 'soy sauce',
+    281: 'tofu',
 }
 
 # Allergen augmentation parameters (REDUCED - was causing underfitting)
