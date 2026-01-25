@@ -3,7 +3,7 @@ import os
 import sys
 import torch
 import torch.optim as optim
-from torch.optim.lr_scheduler import ReduceLROnPlateau
+from torch.optim.lr_scheduler import ReduceLROnPlateau, CosineAnnealingWarmRestarts
 import numpy as np
 from tqdm import tqdm
 import json
@@ -271,11 +271,23 @@ def train(backbone='efficientnet_b0', num_epochs=None, resume_from=None, freeze_
         pos_weight = compute_pos_weight().to(device)
         print(f"✓ pos_weight computed: min={pos_weight.min():.2f}, max={pos_weight.max():.2f}, mean={pos_weight.mean():.2f}")
     
-    criterion = CombinedLoss(class_weight=1.0, ingredient_weight=1.0, pos_weight=pos_weight)
+    # Run 6: Added label_smoothing=0.1
+    criterion = CombinedLoss(
+        class_weight=1.0, 
+        ingredient_weight=1.0, 
+        pos_weight=pos_weight,
+        label_smoothing=0.1
+    )
+    
     optimizer = optim.Adam(model.parameters(), lr=learning_rate, weight_decay=config.WEIGHT_DECAY)
-    scheduler = ReduceLROnPlateau(
-        optimizer, mode='min', factor=config.REDUCE_LR_FACTOR,
-        patience=config.REDUCE_LR_PATIENCE
+    
+    # Run 6: Switched to CosineAnnealingWarmRestarts
+    # Restart every 10 epochs, then doubling the cycle length (10, 20, 40...)
+    scheduler = CosineAnnealingWarmRestarts(
+        optimizer, 
+        T_0=10, 
+        T_mult=2, 
+        eta_min=1e-6
     )
     
     # Resume from checkpoint if specified
@@ -307,8 +319,8 @@ def train(backbone='efficientnet_b0', num_epochs=None, resume_from=None, freeze_
         # Validate
         val_metrics = validate(model, val_loader, criterion, device)
         
-        # Update learning rate
-        scheduler.step(val_metrics['loss'])
+        # Update learning rate (CosineAnnealing steps per epoch without argument)
+        scheduler.step()
         
         # Save metrics
         history['train'].append(train_metrics)

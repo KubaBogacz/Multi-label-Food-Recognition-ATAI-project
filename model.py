@@ -114,13 +114,13 @@ class FoodClassificationModel(nn.Module):
 class CombinedLoss(nn.Module):
     """Combined loss for multi-task learning with optional pos_weight for ingredient imbalance"""
     
-    def __init__(self, class_weight=1.0, ingredient_weight=1.0, pos_weight=None):
+    def __init__(self, class_weight=1.0, ingredient_weight=1.0, pos_weight=None, label_smoothing=0.0):
         super(CombinedLoss, self).__init__()
         self.class_weight = class_weight
         self.ingredient_weight = ingredient_weight
         
         # Cross-entropy for single-label class classification
-        self.class_criterion = nn.CrossEntropyLoss()
+        self.class_criterion = nn.CrossEntropyLoss(label_smoothing=label_smoothing)
         
         # Binary cross-entropy with logits for multi-label ingredient classification
         # Using BCEWithLogitsLoss for numerical stability (combines sigmoid + BCE)
