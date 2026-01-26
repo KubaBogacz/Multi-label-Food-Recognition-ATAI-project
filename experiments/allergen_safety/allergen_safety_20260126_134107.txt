@@ -1,0 +1,91 @@
+================================================================================
+ALLERGEN SAFETY EVALUATION REPORT
+================================================================================
+Model: best_model.pth
+Split: val
+Samples: 19826
+Threshold: 0.5 (default)
+
+OVERALL ALLERGEN DETECTION METRICS:
+----------------------------------------
+Total Allergen Instances: 20392
+True Positives (Detected):     16840
+FALSE NEGATIVES (MISSED):      3552 *** SAFETY CRITICAL ***
+False Positives (False Alarm): 22039
+True Negatives (Correct Safe): 1067825
+
+TPR (Recall):    82.58%
+FNR (Miss Rate): 17.42% <-- CRITICAL SAFETY METRIC
+FPR:             2.02%
+Precision:       43.31%
+F1-Score:        0.5682
+
+
+PER-CATEGORY ALLERGEN METRICS:
+============================================================
+
+NUT/PEANUT:
+  Instances: 1286
+  TP: 1136 | FN: 150
+  TPR: 88.34% | FNR: 11.66%
+
+SHELLFISH:
+  Instances: 2402
+  TP: 1729 | FN: 673
+  TPR: 71.98% | FNR: 28.02%
+
+FISH:
+  Instances: 2226
+  TP: 1690 | FN: 536
+  TPR: 75.92% | FNR: 24.08%
+
+DAIRY:
+  Instances: 5561
+  TP: 4740 | FN: 821
+  TPR: 85.24% | FNR: 14.76%
+
+EGGS:
+  Instances: 2821
+  TP: 2401 | FN: 420
+  TPR: 85.11% | FNR: 14.89%
+
+GLUTEN/WHEAT:
+  Instances: 4737
+  TP: 4058 | FN: 679
+  TPR: 85.67% | FNR: 14.33%
+
+SOY:
+  Instances: 1359
+  TP: 1086 | FN: 273
+  TPR: 79.91% | FNR: 20.09%
+
+
+PER-INGREDIENT DETAILED ANALYSIS:
+============================================================
+
+MOST DANGEROUS (Highest False Negatives):
+  egg: FN=326/2423 (TPR=86.5%, FNR=13.5%)
+  shrimp: FN=301/995 (TPR=69.7%, FNR=30.3%)
+  noodles: FN=225/1164 (TPR=80.7%, FNR=19.3%)
+  fish: FN=208/742 (TPR=72.0%, FNR=28.0%)
+  butter: FN=190/1446 (TPR=86.9%, FNR=13.1%)
+  flour: FN=176/1537 (TPR=88.5%, FNR=11.5%)
+  bread: FN=169/1373 (TPR=87.7%, FNR=12.3%)
+  soy sauce: FN=149/688 (TPR=78.3%, FNR=21.7%)
+  cream: FN=127/1100 (TPR=88.5%, FNR=11.5%)
+  cheese: FN=125/1039 (TPR=88.0%, FNR=12.0%)
+
+SAFEST (Zero False Negatives):
+
+
+THRESHOLD ANALYSIS FOR 100% TPR:
+============================================================
+100% TPR NOT achievable
+Best: TPR=99.48% at threshold 0.01
+Remaining FN: 106.0
+
+WARNING: 3552 allergen instances MISSED
+
+Current TPR: 82.58%
+Target TPR:  100.00%
+Gap:         17.42%
