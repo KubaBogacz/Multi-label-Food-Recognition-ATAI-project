@@ -29,17 +29,18 @@ wheels/
 # PyTorch (Ignore weights)
 *.pth
 *.pt
-#Idk, it is probably too fat for githubxd 
-!best_model.pth
 
-# Logs (Ignore training logs)
-logs/
+# Logs (Keep logs as requested)
+# !logs/ 
+# (logs/ is not ignored, and *.log is NOT ignored here so they will be tracked)
 
-# Checkpoints (Ignore all training checkpoints)
-checkpoints/
+# Checkpoints (Keep structure, empty content)
+# checkpoints/* # Commented out to allow tracking of logs/history inside run folders
+!checkpoints/.gitkeep
 
-# Training history JSON files
-training_history*.json
+# Do not ignore logs and history
+!*.log
+!*.json
 
 # Data (Images empty, Metadata kept)
 data/images/*
