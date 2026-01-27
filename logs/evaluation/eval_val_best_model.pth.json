@@ -1,0 +1,12 @@
+{
+    "model_path": "c:\\Users\\ladha\\Downloads\\latest\\Multi-label-Food-Recognition-ATAI-project-main\\models\\best_model.pth",
+    "split": "val",
+    "timestamp": "2026-01-24 16:36:45",
+    "metrics": {
+        "ingredient_accuracy": 0.9401815228380267,
+        "ingredient_precision": 0.10678887349461792,
+        "ingredient_recall": 0.31779257849666986,
+        "ingredient_f1": 0.15985960433950225
+    },
+    "thresholds": "per-class tuned"
+}

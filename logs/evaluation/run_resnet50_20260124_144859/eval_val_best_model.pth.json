@@ -1,0 +1,11 @@
+{
+    "model_path": "checkpoints/run_resnet50_20260124_144859/best_model.pth",
+    "split": "val",
+    "timestamp": "2026-01-24 15:19:04",
+    "metrics": {
+        "ingredient_accuracy": 0.8917962582213488,
+        "ingredient_precision": 0.018300812022785117,
+        "ingredient_recall": 0.09578179511576276,
+        "ingredient_f1": 0.030730094123632663
+    }
+}

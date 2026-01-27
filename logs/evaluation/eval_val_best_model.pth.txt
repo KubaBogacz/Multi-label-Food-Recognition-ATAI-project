@@ -1,0 +1,9 @@
+======================================================================
+EVALUATION RESULTS
+======================================================================
+Ingredient Multi-Label Classification:
+  Accuracy:  94.02%
+  Precision: 0.1068
+  Recall:    0.3178
+  F1-Score:  0.1599
+  Thresholds: per-class tuned

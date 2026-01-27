@@ -1,0 +1,111 @@
+
+================================================================================
+LABEL FILES COMPARISON
+Generated: 2026-01-26 22:04:41
+================================================================================
+
+Full labels path: C:\Users\ladha\Downloads\latest\Multi-label-Food-Recognition-ATAI-project-main\data\processed\labels.npy
+Exists: True
+
+Pruned labels path: C:\Users\ladha\Downloads\latest\Multi-label-Food-Recognition-ATAI-project-main\data\processed\labels_pruned.npy
+Exists: True
+
+================================================================================
+FULL LABELS (labels.npy)
+================================================================================
+Shape: (11934, 532)
+Data type: float32
+Total elements: 6348888
+Total positive labels: 26861
+Sparsity: 99.58%
+Min value: 0.0, Max value: 1.0
+Mean positive per image: 2.25
+Mean positive per ingredient: 50.49
+
+================================================================================
+PRUNED LABELS (labels_pruned.npy)
+================================================================================
+Shape: (11695, 148)
+Data type: float32
+Total elements: 1730860
+Total positive labels: 24749
+Sparsity: 98.57%
+Min value: 0.0, Max value: 1.0
+Mean positive per image: 2.12
+Mean positive per ingredient: 167.22
+
+================================================================================
+DIFFERENCES
+================================================================================
+Difference in images: 239
+Difference in ingredients: 384
+Pruning removed 384 rare ingredients
+Kept 148 ingredients out of 532
+
+================================================================================
+INGREDIENT FREQUENCY ANALYSIS
+================================================================================
+
+Full labels ingredient frequency:
+  Min frequency: 1
+  Max frequency: 1849
+  Mean frequency: 50.49
+  Median frequency: 6.00
+  Std deviation: 149.78
+  Imbalance ratio (max/min): 1849.0x
+
+Pruned labels ingredient frequency:
+  Min frequency: 20
+  Max frequency: 1849
+  Mean frequency: 167.22
+  Median frequency: 72.00
+  Std deviation: 248.42
+  Imbalance ratio (max/min): 92.4x
+
+  Ingredients with < 2 samples: 2
+
+  Ingredients with < 5 samples: 221
+
+  Ingredients with < 10 samples: 313
+
+================================================================================
+IMAGE-LEVEL STATISTICS
+================================================================================
+
+Full labels samples per image:
+  Min: 0
+  Max: 14
+  Mean: 2.25
+  Median: 2.00
+
+Pruned labels samples per image:
+  Min: 0
+  Max: 13
+  Mean: 2.12
+  Median: 2.00
+
+Images with zero labels (after pruning): 1053
+
+Total image IDs in file: 11934
+Mismatch with full labels: 0
+Mismatch with pruned labels: 239
+
+================================================================================
+VOCABULARY INFORMATION
+================================================================================
+
+Ingredient vocabulary size: 148
+
+First 10 ingredients:
+  1. 'egg' (id=0, frequency=1849)
+  2. 'onion' (id=1, frequency=1365)
+  3. 'milk' (id=2, frequency=983)
+  4. 'shallot' (id=3, frequency=911)
+  5. 'ginger' (id=4, frequency=879)
+  6. 'cinnamon' (id=5, frequency=738)
+  7. 'honey' (id=6, frequency=604)
+  8. 'butter' (id=7, frequency=568)
+  9. 'cilantro' (id=8, frequency=569)
+  10. 'cumin' (id=9, frequency=490)
+
+================================================================================
